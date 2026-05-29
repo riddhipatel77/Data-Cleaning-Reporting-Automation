@@ -1,0 +1,2 @@
+before_rows,before_cols,before_nulls,before_dupes,after_rows,after_cols,after_nulls,after_dupes,nulls_filled,outliers_capped,run_timestamp
+9994,15,19983,17,9977,13,0,4,9,4073,2026-05-29T21:46:12
